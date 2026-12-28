@@ -1,0 +1,21 @@
+# Secrets & environment variables — NEVER commit these!
+.env
+.env.local
+.env.*
+!.env.example
+secrets.json
+secrets.*
+*.key
+*.pem
+config.local.js
+
+# Dependencies & build artifacts
+node_modules/
+dist/
+.wrangler/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
