@@ -227,8 +227,8 @@
         <button
           type="button"
           id="downloadAppBtn"
-          title="تحميل التطبيق للهاتف"
-          aria-label="تحميل التطبيق للهاتف"
+          title="تثبيت التطبيق عبر Chrome"
+          aria-label="تثبيت التطبيق عبر Chrome"
           class="download-circle-btn w-9 h-9 rounded-full flex items-center justify-center text-sky-200 hover:text-white transition cursor-pointer"
         >
           <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
@@ -620,7 +620,7 @@
 
   </div>
 
-  <!-- Download App to Phone Modal -->
+  <!-- Chrome PWA Install App Modal -->
   <div
     id="downloadModal"
     class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm"
@@ -633,8 +633,8 @@
         <div class="flex items-center gap-2.5">
           <img src="data:image/jpeg;base64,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" alt="Wi-Fi Pro Logo" class="w-11 h-11 rounded-2xl object-cover shrink-0 border border-sky-400/45 shadow-lg shadow-sky-500/25" />
           <div>
-            <h2 id="downloadModalTitle" class="text-sm font-extrabold text-white">تحميل التطبيق للهاتف</h2>
-            <p class="text-[11px] text-slate-400">نسخة كاملة تعمل بدون إعلانات</p>
+            <h2 id="downloadModalTitle" class="text-sm font-extrabold text-white">تثبيت التطبيق عبر Chrome</h2>
+            <p id="installModalSubtitle" class="text-[11px] text-slate-400">يتحوّل الموقع إلى تطبيق مستقل بشعاره</p>
           </div>
         </div>
         <button type="button" id="closeDownloadModalBtn" aria-label="إغلاق" class="w-8 h-8 rounded-full bg-slate-800 text-slate-300 font-bold cursor-pointer">✕</button>
@@ -642,16 +642,22 @@
 
       <button
         type="button"
-        id="confirmDownloadHtmlBtn"
-        class="w-full py-3 rounded-2xl bg-gradient-to-l from-sky-500 to-emerald-400 text-slate-950 font-black text-sm flex items-center justify-center gap-2 shadow-lg shadow-sky-500/20 active:scale-95 transition cursor-pointer"
+        id="installPwaBtn"
+        class="w-full py-3.5 px-4 rounded-2xl bg-gradient-to-l from-sky-500 to-emerald-400 hover:from-sky-400 hover:to-emerald-300 text-slate-950 font-black text-sm flex items-center justify-center gap-2 shadow-lg shadow-sky-500/25 active:scale-95 transition cursor-pointer"
       >
-        <span>تحميل ملف التطبيق الآن (HTML)</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        <span id="installPwaBtnText">تثبيت التطبيق على الهاتف الآن</span>
       </button>
 
-      <div class="rounded-2xl bg-slate-950/70 border border-slate-800 p-3 text-[11px] text-slate-300 space-y-1.5 leading-relaxed">
-        <p class="font-extrabold text-sky-300">📱 التثبيت كأيقونة على الشاشة الرئيسية:</p>
-        <p>• <strong>أندرويد (Chrome):</strong> القائمة <strong>⋮</strong> ← «إضافة إلى الشاشة الرئيسية».</p>
-        <p>• <strong>آيفون (Safari):</strong> زر المشاركة ← «إضافة إلى الصفحة الرئيسية».</p>
+      <div id="installStepsBox" class="rounded-2xl bg-slate-950/75 border border-slate-800 p-3.5 text-xs text-slate-300 space-y-2 leading-relaxed">
+        <p class="font-extrabold text-sky-300">📱 إن لم تظهر نافذة التثبيت تلقائياً:</p>
+        <p>1. اضغط على زر القائمة <strong>⋮</strong> في أعلى متصفح <strong>Chrome</strong>.</p>
+        <p>2. اختر <strong>«تثبيت التطبيق»</strong> أو <strong>«إضافة إلى الشاشة الرئيسية»</strong>.</p>
+        <p>3. اضغط <strong>«تثبيت»</strong> ليظهر <strong>Wi-Fi Pro</strong> كتطبيق مستقل على هاتفك.</p>
       </div>
     </div>
   </div>
@@ -1173,6 +1179,7 @@
     function openDownloadModal() {
       const m = document.getElementById('downloadModal');
       m.style.display = 'flex';
+      updateInstallModalUI();
       m.classList.remove('hidden');
     }
     function closeDownloadModal() {
@@ -1180,21 +1187,62 @@
       m.style.display = 'none';
       m.classList.add('hidden');
     }
-    function downloadAppFile() {
-      try {
-        const blob = new Blob(['<!DOCTYPE html>\n' + document.documentElement.outerHTML], { type: 'text/html;charset=utf-8' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = 'wifi-pro-app.html';
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        setTimeout(() => URL.revokeObjectURL(url), 1500);
-        showToast('بدأ تحميل التطبيق للهاتف');
+    let deferredInstallPrompt = null;
+
+    function isAppInstalled() {
+      return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+    }
+
+    function updateInstallModalUI() {
+      const btn = document.getElementById('installPwaBtn');
+      const btnText = document.getElementById('installPwaBtnText');
+      const sub = document.getElementById('installModalSubtitle');
+      if (isAppInstalled()) {
+        btnText.textContent = 'التطبيق مثبّت بالفعل على جهازك ✅';
+        btn.disabled = true;
+        btn.classList.add('opacity-70');
+        sub.textContent = 'تستعمل الآن نسخة التطبيق المستقلة';
+      } else if (deferredInstallPrompt) {
+        btnText.textContent = 'تثبيت التطبيق على الهاتف الآن';
+        btn.disabled = false;
+        btn.classList.remove('opacity-70');
+        sub.textContent = 'جاهز للتثبيت المباشر عبر Chrome';
+      } else {
+        btnText.textContent = 'تثبيت عبر قائمة Chrome (⋮)';
+        btn.disabled = false;
+        btn.classList.remove('opacity-70');
+        sub.textContent = 'يتحوّل الموقع إلى تطبيق مستقل بشعاره';
+      }
+    }
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      updateInstallModalUI();
+    });
+
+    window.addEventListener('appinstalled', () => {
+      deferredInstallPrompt = null;
+      updateInstallModalUI();
+      showToast('تم تثبيت Wi-Fi Pro على هاتفك بنجاح ✅');
+      closeDownloadModal();
+    });
+
+    async function triggerChromeInstall() {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        const choice = await deferredInstallPrompt.userChoice;
+        if (choice && choice.outcome === 'accepted') {
+          showToast('جاري تثبيت التطبيق...');
+        }
+        deferredInstallPrompt = null;
+        updateInstallModalUI();
         closeDownloadModal();
-      } catch (e) {
-        showToast('استخدم خيار حفظ الصفحة من المتصفح');
+      } else {
+        const steps = document.getElementById('installStepsBox');
+        steps.classList.add('border-sky-400/60', 'bg-sky-950/35');
+        setTimeout(() => steps.classList.remove('border-sky-400/60', 'bg-sky-950/35'), 2000);
+        showToast('اضغط قائمة Chrome (⋮) ← تثبيت التطبيق');
       }
     }
 
@@ -1324,7 +1372,8 @@
       // Download modal
       document.getElementById('downloadAppBtn').addEventListener('click', openDownloadModal);
       document.getElementById('closeDownloadModalBtn').addEventListener('click', closeDownloadModal);
-      document.getElementById('confirmDownloadHtmlBtn').addEventListener('click', downloadAppFile);
+      document.getElementById('installPwaBtn').addEventListener('click', triggerChromeInstall);
+      updateInstallModalUI();
       document.getElementById('downloadModal').addEventListener('click', e => {
         if (e.target.id === 'downloadModal') closeDownloadModal();
       });
